@@ -1,0 +1,2 @@
+ALTER TABLE maquinarias
+ALTER COLUMN patente DROP NOT NULL;

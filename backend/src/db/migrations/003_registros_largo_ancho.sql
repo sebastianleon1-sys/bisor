@@ -1,0 +1,3 @@
+ALTER TABLE registros_diarios
+ADD COLUMN IF NOT EXISTS largo_metros NUMERIC(12,2),
+ADD COLUMN IF NOT EXISTS ancho_metros NUMERIC(12,2);

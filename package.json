@@ -1,0 +1,23 @@
+{
+  "name": "sistema-obras",
+  "version": "1.0.0",
+  "description": "Sistema de gestion de obras con backend Express, PostgreSQL y frontend React/Vite.",
+  "main": "index.js",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint",
+    "migrate": "npm --prefix backend run migrate",
+    "create:superadmin": "npm --prefix backend run create:superadmin",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "^3.8.3"
+  }
+}

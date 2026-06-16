@@ -1,0 +1,2 @@
+ALTER TABLE planillas
+  ADD COLUMN IF NOT EXISTS descripcion VARCHAR(50);
